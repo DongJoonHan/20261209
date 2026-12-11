@@ -151,3 +151,12 @@
 - 최상단에는 각 지표가 목표를 만족했는지 여부를 한 눈에 보이도록 표시
 - UI 디자인은 엘레강스하게. 하지만 심플하게, 하지만 모던하게
 
+# Jenkins 연결
+
+이 프로젝트를 이 PC에 있는 Jenkins 에서 매 10분마다 실행할거야.
+Jenkinsfile 을 만들고, 이 파일에 따라 빌드와 대시보드 생성하도록 해줘.
+대시보드는 jenkins 내에서 링크로 열릴 수 있도록 해줘.
+Warnings, Junit Report 등을 이용해서 테스트, 정적분석, Lizard 등의 결과를 Jenkins 내에서 표시해줘.
+필요한 플러그인은 네가 다운받아도 되고, Jenkins 권한은 jenkins 폴더 내의 .env 파일에 있어.
+Jenkins는 Docker에서 실행되고 있어.
+
